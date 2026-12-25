@@ -1,0 +1,45 @@
+FINAL LINEAR REGRESSION PROJECT RESULTS
+======================================================================
+
+Dataset: Abalone
+Original Model - Best K: 9
+Original Model - Best MSE: 4.884939
+Modified Model - Best K: 8
+Modified Model - Best MSE: 10.398047
+MSE Change: 112.86%
+Best Performing Model: Original Linear Regression
+
+Dataset: Parkinsons - Motor UPDRS
+Original Model - Best K: 6
+Original Model - Best MSE: 56.113954
+Modified Model - Best K: 5
+Modified Model - Best MSE: 66.081986
+MSE Change: 17.76%
+Best Performing Model: Original Linear Regression
+
+Dataset: Parkinsons - Total UPDRS
+Original Model - Best K: 6
+Original Model - Best MSE: 94.812823
+Modified Model - Best K: 6
+Modified Model - Best MSE: 114.497449
+MSE Change: 20.76%
+Best Performing Model: Original Linear Regression
+
+
+======================================================================
+COEFFICIENT MODIFICATION SUMMARY
+
+Dataset: Abalone
+Average Modified Coefficients: 10.00
+Average Retained Coefficients: 0.00
+Average Modified Percentage: 100.00%
+
+Dataset: Parkinsons - Motor UPDRS
+Average Modified Coefficients: 19.00
+Average Retained Coefficients: 0.00
+Average Modified Percentage: 100.00%
+
+Dataset: Parkinsons - Total UPDRS
+Average Modified Coefficients: 19.00
+Average Retained Coefficients: 0.00
+Average Modified Percentage: 100.00%
